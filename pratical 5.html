@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CityCare Hospital Registration</title>
+    <link rel="stylesheet" href="pratical 5.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>✚ CityCare Hospital</h1>
+            <p>Patient Registration Portal</p>
+        </div>
+
+        <form id="registrationForm" novalidate>
+
+            <h2>Patient Details</h2>
+
+            <label>Full Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your full name"
+                   maxlength="40" required>
+            <small id="nameError"></small>
+
+            <label>Email Address</label>
+            <input type="email" id="email"
+                   placeholder="example@gmail.com" required>
+            <small id="emailError"></small>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile"
+                   placeholder="Enter 10 digit mobile number"
+                   maxlength="10" required>
+            <small id="mobileError"></small>
+
+            <label>Date of Birth</label>
+            <input type="date" id="dob"
+                   min="1900-01-01" required>
+            <small id="dobError"></small>
+
+            <label>Gender</label>
+            <div class="radio">
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Other"> Other
+            </div>
+            <small id="genderError"></small>
+
+            <label>Blood Group</label>
+            <select id="blood">
+                <option value="">Select Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>O+</option>
+                <option>O-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+            </select>
+            <small id="bloodError"></small>
+
+            <label>Department</label>
+            <select id="department">
+                <option value="">Select Department</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+                <option>Dermatology</option>
+                <option>General Medicine</option>
+                <option>Pediatrics</option>
+            </select>
+            <small id="departmentError"></small>
+
+            <label>Appointment Date</label>
+            <input type="date" id="appointment" required>
+            <small id="appointmentError"></small>
+
+            <label>Address</label>
+            <textarea id="address"
+                      placeholder="Enter your address"
+                      maxlength="200" required></textarea>
+            <small id="addressError"></small>
+
+            <h2>Account Security</h2>
+
+            <label>Password</label>
+            <input type="password" id="password"
+                   placeholder="Enter password" required>
+            <small id="passwordError"></small>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword"
+                   placeholder="Confirm password" required>
+            <small id="confirmError"></small>
+
+            <label>Upload Medical Report (PDF)</label>
+            <input type="file" id="file"
+                   accept=".pdf">
+            <small id="fileError"></small>
+
+            <div class="check">
+                <input type="checkbox" id="terms">
+                <span>I agree to the terms and conditions.</span>
+            </div>
+            <small id="termsError"></small>
+
+            <button type="submit">Register Now</button>
+
+            <p id="success"></p>
+
+        </form>
+
+    </div>
+
+    <script src="pratical 5.js"></script>
+
+</body>
+</html>
