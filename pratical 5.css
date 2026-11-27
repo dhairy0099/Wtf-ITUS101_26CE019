@@ -1,0 +1,126 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf3f8;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.container {
+    background: white;
+    width: 450px;
+    max-width: 100%;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000020;
+    overflow: hidden;
+}
+
+.header {
+    background: #087f8c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.header p {
+    margin-bottom: 0;
+}
+
+form {
+    padding: 25px;
+}
+
+h2 {
+    color: #087f8c;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    margin-top: 7px;
+    border: 1px solid #3a96e1;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 85px;
+    resize: vertical;
+}
+
+.radio {
+    margin-top: 12px;
+}
+
+.radio input {
+    margin-left: 10px;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.check input {
+    width: 17px;
+    height: 17px;
+}
+
+small {
+    display: block;
+    color: red;
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+button {
+    width: 100%;
+    background: #087f8c;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 22px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #05616b;
+}
+
+#success {
+    color: green;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media(max-width: 500px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    form {
+        padding: 18px;
+    }
+}
