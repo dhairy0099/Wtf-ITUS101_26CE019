@@ -1,0 +1,72 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WanderGo Travels</title>
+    <link rel="stylesheet" href="pratical 6.css">
+</head>
+<body>
+
+    <header>
+        <h1>WanderGo Travels</h1>
+        <p>Explore the World, Enjoy Your Journey!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+        <button onclick="changeTheme()">Change Theme</button>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Find Your Next Destination</h2>
+        <p>Travel with us and make beautiful memories.</p>
+    </section>
+
+    <section class="offer">
+        <h3 id="offer">Welcome! Get 20% discount on your first trip.</h3>
+    </section>
+
+    <section id="packages">
+        <h2>Our Travel Packages</h2>
+
+        <p id="loading">Loading packages...</p>
+
+        <div id="packageList"></div>
+
+        <p id="error"></p>
+    </section>
+
+    <section class="preference">
+        <h2>Select Your Favourite Destination</h2>
+
+        <select id="destination">
+            <option value="">Select Destination</option>
+            <option value="Goa">Goa</option>
+            <option value="Manali">Manali</option>
+            <option value="Jaipur">Jaipur</option>
+            <option value="Kerala">Kerala</option>
+        </select>
+
+        <button onclick="saveDestination()">Save</button>
+
+        <p id="result"></p>
+        <p id="session"></p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: wandergo@gmail.com</p>
+        <p>Phone: 9876543210</p>
+    </section>
+
+    <footer>
+        <p>© 2026 WanderGo Travels</p>
+    </footer>
+
+    <script src="pratical 6.js"></script>
+
+</body>
+</html>
