@@ -1,0 +1,118 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f7f7;
+    color: #333;
+}
+
+header {
+    background-color: teal;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #075c5c;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero {
+    text-align: center;
+    background-color: #d5eeee;
+    padding: 50px 15px;
+}
+
+.offer {
+    background-color: #ffe5a0;
+    text-align: center;
+    padding: 15px;
+    margin: 20px;
+}
+
+#packages {
+    text-align: center;
+    padding: 25px;
+}
+
+#packageList {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+}
+
+.card h3 {
+    color: teal;
+}
+
+.preference {
+    text-align: center;
+    padding: 30px;
+}
+
+select {
+    padding: 10px;
+}
+
+#contact {
+    text-align: center;
+    padding: 25px;
+}
+
+footer {
+    background-color: #075c5c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.dark {
+    background-color: #222;
+    color: white;
+}
+
+.dark .card {
+    background-color: #444;
+    color: white;
+}
+
+.dark .hero {
+    background-color: #344;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .card {
+        width: 85%;
+    }
+}
